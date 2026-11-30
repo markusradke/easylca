@@ -81,7 +81,7 @@ rerun_lca(titanic_lca_results)
 
 7. After deciding on a specific model, you can view its estimated class profiles in another HTML report created in the current working directory.
 ```r
-generate_model_report(titanic_lca_resutls, 2, 6)
+generate_model_report(titanic_lca_results, 2, 6)
 ```
 
 
