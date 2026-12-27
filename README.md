@@ -16,7 +16,7 @@ devtools::install_github("markusradke/easylca")
 ```
 
 > [!IMPORTANT]
-> Be aware: *MPlus 8.4* must to be installed on your computer in order to use `easylca` and is *not* installed together with this package.
+> Be aware: *MPlus 8.4* must be installed on your computer in order to use `easylca` and is *not* installed together with this package.
 
 
 `easylca` also depends on the `rhdf5` package. Depending on your environment you may need to install the `BiocManager` package manager first to install the `rhdf5` package. If required, please follow the two commands below to complete installation. 
@@ -34,13 +34,13 @@ devtools::install_github("markusradke/MplusAutomation")
 
 ## How to conduct LCA with `easylca`
 Follow these steps to conduct a (mixed mode) latent class analysis (LCA) using `easylca`: 
-1. Prepare your data for an analysis with Mplus. Please note that all discrete variables must be stored in **integer**-vectors within your data frame with values greater or equal 1 and with fewer than 10 different levels. All continuous variables must be stored in **numeric**/**double** vectors. For the analysis with *Mplus*, variable names also should not start with a number and must consists of a maximum of 8 characters.
+1. Prepare your data for an analysis with Mplus. Please note that all discrete variables must be stored in **integer**-vectors within your data frame with values greater or equal 1 and with fewer than 10 different levels. All continuous variables must be stored in **numeric**/**double** vectors. For the analysis with *Mplus*, variable names also should not start with a number and must consist of a maximum of 8 characters.
 ```r
 # This is our ready-made example data set:
 titanic_passengers 
 ```
 
-2. Inspect the relevant statistics for on the data for model definition with an HTML report that is created in the current working directory.
+2. Inspect the relevant statistics of the data for model definition with an HTML report that is created in the current working directory.
 ```r 
 generate_data_diagnosis_report(titanic_passengers)
 ```
@@ -90,7 +90,7 @@ generate_model_report(titanic_lca_results, 2, 6)
 # for example
 titanic_lca_results$summary # overview of different models
 titanic_lca_results$models[[2]][[6]]$parameters # model parameters of model type 2, 6 classes
-titanic_lca_results$models[[2]][[6]]$savedata # class assignements
+titanic_lca_results$models[[2]][[6]]$savedata # class assignments
 ```
 
 Please refer to the corresponding help functions (e.g., `?define_lca()`) to see a reference of all function arguments.
